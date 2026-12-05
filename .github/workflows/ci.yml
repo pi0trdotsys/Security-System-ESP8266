@@ -29,3 +29,7 @@ jobs:
       # Remove -x once that line is fixed.
       - name: Compile Python files
         run: python -m compileall -q -x 'db\.py$' .
+      - name: Run tests
+        run: |
+          python -m pip install flask pymysql pytest
+          python -m pytest -q
