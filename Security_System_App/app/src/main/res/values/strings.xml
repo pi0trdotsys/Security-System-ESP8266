@@ -9,4 +9,5 @@
     <string name="leak">leak</string>
     <string name="cloud">cloud</string>
     <string name="question">question</string>
+    <string name="studio_name" translatable="false">NullPointer Studio</string>
 </resources>
