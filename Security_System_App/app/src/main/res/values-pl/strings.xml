@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_system_esp8266">System bezpieczeństwa na ESP8266</string>
+    <string name="status_unknown">Stan: nieznany</string>
+    <string name="home_icon">ikona domu</string>
+    <string name="burglar">włamanie</string>
+    <string name="noise">hałas</string>
+    <string name="fire">pożar</string>
+    <string name="leak">wyciek</string>
+    <string name="cloud">dwutlenek węgla</string>
+    <string name="question">pytanie</string>
+    <string name="connection_found">Jest połączenie.</string>
+    <string name="no_connection">Brak połączenia. Połącz telefon z siecią i spróbuj ponownie.</string>
+</resources>
