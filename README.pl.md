@@ -34,6 +34,7 @@ W repozytorium są elementy, z których składa się system, a nie gotowa instal
 - **Jeden szkic na czujnik:** każdy czujnik zbudujesz i sprawdzisz osobno, w dowolnej kolejności.
 - **API do odczytów:** Flask z osobnymi adresami dla każdego czujnika, żeby dodawać, odczytywać, zmieniać i usuwać wartości.
 - **Wszystko na jednym ekranie:** aplikacja na Androida ma jeden wspólny status oraz kafelki włamania, hałasu, ognia i CO<sub>2</sub> oraz wycieku wody.
+- **Po polsku i po angielsku:** aplikacja na Androida ma język telefonu.
 - **Dokumentacja na miejscu:** noty katalogowe, wyprowadzenia czujników i tabele wpływu CO<sub>2</sub> na człowieka.
 
 ## Jak zacząć

@@ -34,6 +34,7 @@ This repository holds the building blocks of the system rather than a ready-made
 - **One sketch per sensor:** build and test each sensor separately, in any order.
 - **API for readings:** Flask with separate addresses for each sensor to add, read, change and delete values.
 - **Everything on one screen:** the Android app has one overall status and tiles for burglary, noise, fire and CO<sub>2</sub>, and water leak.
+- **English and Polish:** the Android app follows the language of your phone.
 - **Documentation included:** datasheets, sensor pinouts and tables showing how CO<sub>2</sub> affects people.
 
 ## Getting started

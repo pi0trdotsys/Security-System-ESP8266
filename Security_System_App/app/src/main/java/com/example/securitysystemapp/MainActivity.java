@@ -21,11 +21,11 @@ public class MainActivity extends AppCompatActivity {
 
         if (isOnline()) {
             Toast.makeText(MainActivity.this.getApplicationContext(),
-                    "Connection found.", Toast.LENGTH_SHORT).show();
+                    R.string.connection_found, Toast.LENGTH_SHORT).show();
 
         } else {
             Toast.makeText(MainActivity.this.getApplicationContext(),
-                    "No connection found. Connect your device and try again later.", Toast.LENGTH_LONG).show();
+                    R.string.no_connection, Toast.LENGTH_LONG).show();
         }
     }
 
